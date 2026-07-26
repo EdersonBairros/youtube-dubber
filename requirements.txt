@@ -1,0 +1,16 @@
+# Dependências principais do YouTube Video Dubber
+# Instale com:  python -m pip install -r requirements.txt
+yt-dlp
+openai-whisper
+edge-tts
+pydub
+deep-translator
+
+# Detecção de voz (VAD): corrige o início das falas em vídeos com
+# introdução (música/silêncio), mantendo a dublagem sincronizada.
+silero-vad
+scipy
+
+# Necessário apenas no Python 3.13+ (o módulo 'audioop', usado pelo pydub,
+# foi removido nessa versão). Em versões anteriores é ignorado.
+audioop-lts; python_version >= "3.13"

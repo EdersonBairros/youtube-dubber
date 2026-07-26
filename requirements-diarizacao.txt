@@ -1,0 +1,6 @@
+# Extras OPCIONAIS para o modo "diarização" (detecção de quem fala,
+# usado nas Múltiplas vozes — preciso).
+# Instale com:  python -m pip install -r requirements-diarizacao.txt
+# Depois configure o token do HuggingFace no arquivo .env (veja o .env.example).
+pyannote.audio
+scipy
